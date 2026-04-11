@@ -12,12 +12,12 @@
 
                 <li class="nav-item dropdown">
                     <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                        Dropdown link
+                        Menu
                     </a>
                     <ul class="dropdown-menu">
-                        <li><a class="dropdown-item" href="#">Banner</a></li>
+                        <li><a class="dropdown-item" href="pgbanner.php">Banner</a></li>
                         <li><a class="dropdown-item" href="pgcardapio.php">Cardápio</a></li>
-                        <li><a class="dropdown-item" href="#">Pratos</a></li>
+                        <li><a class="dropdown-item" href="pgprato.php">Pratos</a></li>
                         <li><a class="dropdown-item" href="#">Sobre</a></li>
                     </ul>
                 </li>

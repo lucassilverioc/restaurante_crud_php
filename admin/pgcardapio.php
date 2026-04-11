@@ -1,8 +1,6 @@
 <?php
 require 'menu.php';
 require 'config.php';
-
-
 ?>
 
 <!DOCTYPE html>
